@@ -1,25 +1,25 @@
-<svg width="960" height="245" viewBox="0 0 960 245" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="960" height="260" viewBox="0 0 960 260" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <clipPath id="outerClip">
-      <rect x="1" y="1" width="958" height="243" rx="21"/>
+      <rect x="1" y="1" width="958" height="258" rx="20"/>
     </clipPath>
     <clipPath id="cardClip">
-      <rect x="1" y="1" width="290" height="199" rx="18"/>
+      <rect x="1" y="1" width="290" height="214" rx="18"/>
     </clipPath>
-    <linearGradient id="bgGrad" x1="0" y1="0" x2="960" y2="245" gradientUnits="userSpaceOnUse">
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="960" y2="260" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#f8fafc"/>
       <stop offset="50%" stop-color="#ffffff"/>
       <stop offset="100%" stop-color="#f8fafc"/>
     </linearGradient>
-    <linearGradient id="g1" x1="0" y1="0" x2="290" y2="200" gradientUnits="userSpaceOnUse">
+    <linearGradient id="g1" x1="0" y1="0" x2="290" y2="214" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#4f46e5"/>
       <stop offset="100%" stop-color="#0ea5e9"/>
     </linearGradient>
-    <linearGradient id="g2" x1="0" y1="0" x2="290" y2="200" gradientUnits="userSpaceOnUse">
+    <linearGradient id="g2" x1="0" y1="0" x2="290" y2="214" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#06b6d4"/>
       <stop offset="100%" stop-color="#10b981"/>
     </linearGradient>
-    <linearGradient id="g3" x1="0" y1="0" x2="290" y2="200" gradientUnits="userSpaceOnUse">
+    <linearGradient id="g3" x1="0" y1="0" x2="290" y2="214" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#9333ea"/>
       <stop offset="100%" stop-color="#ec4899"/>
     </linearGradient>
@@ -46,73 +46,76 @@
   </defs>
 
   <g clip-path="url(#outerClip)">
-    <rect x="1" y="1" width="958" height="243" fill="url(#bgGrad)"/>
+    <rect x="1" y="1" width="958" height="258" fill="url(#bgGrad)"/>
     <circle class="orb" cx="160" cy="70" r="80" fill="#6366f1" filter="url(#glow)"/>
-    <circle class="orb" cx="480" cy="185" r="85" fill="#06b6d4" filter="url(#glow)"/>
+    <circle class="orb" cx="480" cy="195" r="85" fill="#06b6d4" filter="url(#glow)"/>
     <circle class="orb" cx="800" cy="75" r="80" fill="#ec4899" filter="url(#glow)"/>
-    <rect class="beam" x="0" y="0" width="220" height="245" fill="url(#beamGrad)"/>
+    <rect class="beam" x="0" y="0" width="220" height="260" fill="url(#beamGrad)"/>
 
-    <!-- CARD 1 -->
-    <svg x="22" y="22" width="292" height="201" viewBox="0 0 292 201">
+    <!-- CARD 1: Academic & Teaching -->
+    <svg x="22" y="22" width="292" height="216" viewBox="0 0 292 216">
       <g clip-path="url(#cardClip)">
-        <rect x="1" y="1" width="290" height="199" fill="#ffffff"/>
+        <rect x="1" y="1" width="290" height="214" fill="#ffffff"/>
         <rect x="18" y="20" width="34" height="34" rx="10" fill="url(#g1)"/>
         <path d="M35 28L24 33.5L35 39L46 33.5L35 28ZM28 37V42.5C28 44.5 31.1 46 35 46C38.9 46 42 44.5 42 42.5V37L35 40.5L28 37Z" fill="#ffffff"/>
         <circle class="dot" cx="272" cy="26" r="4" fill="#4f46e5"/>
-        <text x="62" y="34" class="kicker" fill="#4f46e5">ACADEMIC ROLE</text>
-        <text x="62" y="51" class="title">Al-Ayen Iraqi Univ.</text>
-        <text x="18" y="86" class="body">University Lecturer mentoring</text>
-        <text x="18" y="105" class="body">students in Software Engineering,</text>
-        <text x="18" y="124" class="body">Modern Web and Systems Design.</text>
-        <rect x="18" y="152" width="114" height="28" rx="14" fill="url(#g1)"/>
-        <text x="75" y="170" text-anchor="middle" class="pill" fill="#ffffff">FACULTY LECTURER</text>
-        <rect x="140" y="152" width="102" height="28" rx="14" fill="#eef2ff"/>
-        <text x="191" y="170" text-anchor="middle" class="pill" fill="#3730a3">DHI QAR, IRAQ</text>
+        <text x="62" y="34" class="kicker" fill="#4f46e5">ACADEMIC &amp; TEACHING</text>
+        <text x="62" y="51" class="title">Database Lecturer</text>
+        <text x="18" y="84" class="body">Computer Technical Engineer &amp;</text>
+        <text x="18" y="102" class="body">Lecturer at Al-Ayen Iraqi University</text>
+        <text x="18" y="120" class="body">teaching Databases, SQL and</text>
+        <text x="18" y="138" class="body">Software Engineering.</text>
+        <rect x="18" y="166" width="110" height="28" rx="14" fill="url(#g1)"/>
+        <text x="73" y="184" text-anchor="middle" class="pill" fill="#ffffff">AL-AYEN UNIV.</text>
+        <rect x="136" y="166" width="104" height="28" rx="14" fill="#eef2ff"/>
+        <text x="188" y="184" text-anchor="middle" class="pill" fill="#3730a3">DB LECTURER</text>
       </g>
-      <rect x="1" y="1" width="290" height="199" rx="18" fill="none" stroke="#e2e8f0" stroke-width="1.5"/>
+      <rect x="1" y="1" width="290" height="214" rx="18" fill="none" stroke="#e2e8f0" stroke-width="1.5"/>
     </svg>
 
-    <!-- CARD 2 -->
-    <svg x="334" y="22" width="292" height="201" viewBox="0 0 292 201">
+    <!-- CARD 2: Languages & Databases -->
+    <svg x="334" y="22" width="292" height="216" viewBox="0 0 292 216">
       <g clip-path="url(#cardClip)">
-        <rect x="1" y="1" width="290" height="199" fill="#ffffff"/>
+        <rect x="1" y="1" width="290" height="214" fill="#ffffff"/>
         <rect x="18" y="20" width="34" height="34" rx="10" fill="url(#g2)"/>
-        <rect x="28" y="30" width="14" height="14" rx="3" stroke="#ffffff" stroke-width="2" fill="none"/>
-        <path d="M32 26V30M38 26V30M32 44V48M38 44V48M24 34H28M24 40H28M42 34H46M42 40H46" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+        <ellipse cx="35" cy="30" rx="8" ry="3.2" stroke="#ffffff" stroke-width="1.8" fill="none"/>
+        <path d="M27 30V37C27 38.8 30.6 40.2 35 40.2C39.4 40.2 43 38.8 43 37V30M27 37V43.5C27 45.3 30.6 46.7 35 46.7C39.4 46.7 43 45.3 43 43.5V37" stroke="#ffffff" stroke-width="1.8" fill="none"/>
         <circle class="dot" cx="272" cy="26" r="4" fill="#10b981"/>
-        <text x="62" y="34" class="kicker" fill="#0891b2">ENGINEERING FOCUS</text>
-        <text x="62" y="51" class="title">Enterprise and AI</text>
-        <text x="18" y="86" class="body">Offline-First LAN School ERP,</text>
-        <text x="18" y="105" class="body">WebRTC Live Streaming, QR</text>
-        <text x="18" y="124" class="body">Attendance, Local AI and PWA.</text>
-        <rect x="18" y="152" width="110" height="28" rx="14" fill="url(#g2)"/>
-        <text x="73" y="170" text-anchor="middle" class="pill" fill="#ffffff">FULL-STACK ERP</text>
-        <rect x="136" y="152" width="88" height="28" rx="14" fill="#ecfdf5"/>
-        <text x="180" y="170" text-anchor="middle" class="pill" fill="#065f46">LOCAL AI</text>
+        <text x="62" y="34" class="kicker" fill="#0891b2">LANGUAGES &amp; DATABASES</text>
+        <text x="62" y="51" class="title">Multi-Language &amp; SQL</text>
+        <text x="18" y="84" class="body">Proficient in TypeScript, Python,</text>
+        <text x="18" y="102" class="body">Java, Kotlin, C++, PHP, SQLite</text>
+        <text x="18" y="120" class="body">WAL, MySQL, PostgreSQL and</text>
+        <text x="18" y="138" class="body">Query Tuning.</text>
+        <rect x="18" y="166" width="110" height="28" rx="14" fill="url(#g2)"/>
+        <text x="73" y="184" text-anchor="middle" class="pill" fill="#ffffff">8+ LANGUAGES</text>
+        <rect x="136" y="166" width="108" height="28" rx="14" fill="#ecfdf5"/>
+        <text x="190" y="184" text-anchor="middle" class="pill" fill="#065f46">RDBMS DESIGN</text>
       </g>
-      <rect x="1" y="1" width="290" height="199" rx="18" fill="none" stroke="#e2e8f0" stroke-width="1.5"/>
+      <rect x="1" y="1" width="290" height="214" rx="18" fill="none" stroke="#e2e8f0" stroke-width="1.5"/>
     </svg>
 
-    <!-- CARD 3 -->
-    <svg x="646" y="22" width="292" height="201" viewBox="0 0 292 201">
+    <!-- CARD 3: Systems & Security -->
+    <svg x="646" y="22" width="292" height="216" viewBox="0 0 292 216">
       <g clip-path="url(#cardClip)">
-        <rect x="1" y="1" width="290" height="199" fill="#ffffff"/>
+        <rect x="1" y="1" width="290" height="214" fill="#ffffff"/>
         <rect x="18" y="20" width="34" height="34" rx="10" fill="url(#g3)"/>
         <path d="M35 26L26 30V36.5C26 41.8 29.8 46.6 35 48C40.2 46.6 44 41.8 44 36.5V30L35 26Z" stroke="#ffffff" stroke-width="2" fill="none"/>
         <path d="M31.5 37L34 39.5L39 34.5" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
         <circle class="dot" cx="272" cy="26" r="4" fill="#ec4899"/>
-        <text x="62" y="34" class="kicker" fill="#9333ea">SECURITY AND STACK</text>
-        <text x="62" y="51" class="title">Hardened Architecture</text>
-        <text x="18" y="86" class="body">AES-256-GCM Vault, RBAC,</text>
-        <text x="18" y="105" class="body">IDOR Protection, Audit Logs,</text>
-        <text x="18" y="124" class="body">TypeScript, React 19 and Node.</text>
-        <rect x="18" y="152" width="110" height="28" rx="14" fill="url(#g3)"/>
-        <text x="73" y="170" text-anchor="middle" class="pill" fill="#ffffff">AES-256-GCM</text>
-        <rect x="136" y="152" width="96" height="28" rx="14" fill="#fdf2f8"/>
-        <text x="184" y="170" text-anchor="middle" class="pill" fill="#9d174d">99/99 AUDIT</text>
+        <text x="62" y="34" class="kicker" fill="#9333ea">SYSTEMS &amp; SECURITY</text>
+        <text x="62" y="51" class="title">Enterprise Architecture</text>
+        <text x="18" y="84" class="body">Offline-First ERP, WebRTC</text>
+        <text x="18" y="102" class="body">Streaming, Local AI, AES-256-GCM</text>
+        <text x="18" y="120" class="body">Encryption, RBAC and Hardened</text>
+        <text x="18" y="138" class="body">LAN Servers.</text>
+        <rect x="18" y="166" width="110" height="28" rx="14" fill="url(#g3)"/>
+        <text x="73" y="184" text-anchor="middle" class="pill" fill="#ffffff">AES-256-GCM</text>
+        <rect x="136" y="166" width="96" height="28" rx="14" fill="#fdf2f8"/>
+        <text x="184" y="184" text-anchor="middle" class="pill" fill="#9d174d">99/99 AUDIT</text>
       </g>
-      <rect x="1" y="1" width="290" height="199" rx="18" fill="none" stroke="#e2e8f0" stroke-width="1.5"/>
+      <rect x="1" y="1" width="290" height="214" rx="18" fill="none" stroke="#e2e8f0" stroke-width="1.5"/>
     </svg>
   </g>
-  <rect x="1" y="1" width="958" height="243" rx="21" fill="none" stroke="#e2e8f0" stroke-width="1.5"/>
+  <rect x="1" y="1" width="958" height="258" rx="20" fill="none" stroke="#e2e8f0" stroke-width="1.5"/>
 </svg>
