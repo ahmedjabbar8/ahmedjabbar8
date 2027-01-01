@@ -52,11 +52,11 @@
 
 ### Flagship Systems & Research Projects
 
-| Project | Stack & Architecture | Key Capabilities |
+| Project | Stack & Architecture | Key Capabilities & Direct Downloads |
 | :--- | :--- | :--- |
-| **[RTM Ziggurat School ERP v3.0](https://github.com/ahmedjabbar8/rtm-school-system)** | TypeScript, React 19, Express, Dual SQLite WAL / MySQL, WebRTC, PWA | Offline-first internal LAN Enterprise School ERP with Local AI Assistant, Academic Early-Warning scoring, QR/Barcode Attendance, WebRTC Live Classes, Question Bank, Library, Transport, AES-256-GCM Vault, and 99/99 verified E2E Security Audit. |
-| **[MRI Scan — Brain Tumor AI Suite](https://github.com/ahmedjabbar8/mri-scan)** | Python, PySide6, ONNX EfficientNet-B3, OpenCV, SQLite | Clinical radiology desktop suite for 4-class Brain MRI tumor classification (ECE 0.0096), automated lesion localization, calibrated confidence analytics, SQLite patient registry, and structured clinical PDF reporting. |
-| **[Lung Scan — 3D Thoracic CT Studio v2.4.0](https://github.com/ahmedjabbar8/lung-scan)** | TypeScript, React, Three.js, Electron, 3x ONNX 2.5D CNN Ensemble | Offline 3D thoracic CT reconstruction and pulmonary nodule detection workstation (AUC 0.995) featuring NIH 3D Human Reference Atlas, DICOM/LUNA16/NIfTI ingestion, interactive 3D airway/lesion mapping, and biopsy trajectory planning. |
+| **[RTM Ziggurat School ERP v3.0](https://github.com/ahmedjabbar8/rtm-school-system)**<br>[Download ZIP](https://github.com/ahmedjabbar8/rtm-school-system/archive/refs/heads/main.zip) | TypeScript, React 19, Express, Dual SQLite WAL / MySQL, WebRTC, PWA | Offline-first internal LAN Enterprise School ERP with Local AI Assistant, Academic Early-Warning scoring, QR/Barcode Attendance, WebRTC Live Classes, Question Bank, Library, Transport, AES-256-GCM Vault, and 99/99 verified E2E Security Audit. |
+| **[MRI Scan — Brain Tumor AI Suite](https://github.com/ahmedjabbar8/mri-scan)**<br>[Download ZIP](https://github.com/ahmedjabbar8/mri-scan/archive/refs/heads/main.zip) · [Release v1.0.0](https://github.com/ahmedjabbar8/mri-scan/releases/tag/v1.0.0) | Python, PySide6, ONNX EfficientNet-B3, OpenCV, SQLite | Clinical radiology desktop suite for 4-class Brain MRI tumor classification (ECE 0.0096), automated lesion localization, calibrated confidence analytics, 700+ MRI samples, SQLite patient registry, and structured clinical PDF reporting. |
+| **[Lung Scan — 3D Thoracic CT Studio v2.4.0](https://github.com/ahmedjabbar8/lung-scan)**<br>[Download ZIP](https://github.com/ahmedjabbar8/lung-scan/archive/refs/heads/main.zip) · [Release v2.4.0](https://github.com/ahmedjabbar8/lung-scan/releases/tag/v2.4.0) | TypeScript, React, Three.js, Electron, 3x ONNX 2.5D CNN Ensemble | Offline 3D thoracic CT reconstruction and pulmonary nodule detection workstation (AUC 0.995) featuring NIH 3D Human Reference Atlas, DICOM/LUNA16/NIfTI ingestion, 5 ready-to-run 3D CT demo cases, interactive 3D airway/lesion mapping, and biopsy trajectory planning. |
 
 ---
 
