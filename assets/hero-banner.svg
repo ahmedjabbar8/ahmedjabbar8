@@ -31,7 +31,7 @@
     <circle class="glowOrb" cx="130" cy="190" r="105" fill="#6366f1" filter="url(#hGlow)"/>
 
     <text x="48" y="52" class="kicker">COMPUTER TECHNICAL ENGINEER · DATABASE LECTURER · MULTI-LANGUAGE DEVELOPER</text>
-    <text x="48" y="98" class="name">Eng. Ahmed Jabbar Kased</text>
+    <text x="48" y="98" class="name">Eng. Ahmed Jabbar Kasid</text>
     <text x="48" y="128" class="sub">Al-Ayen Iraqi University · Database Instructor, Systems Programmer &amp; Full-Stack Architect</text>
 
     <rect x="48" y="150" width="194" height="30" rx="15" fill="#eef2ff" stroke="#6366f1" stroke-width="1.2"/>
