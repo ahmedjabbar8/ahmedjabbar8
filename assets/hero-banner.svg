@@ -1,0 +1,58 @@
+<svg width="960" height="210" viewBox="0 0 960 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="hBg" x1="0" y1="0" x2="960" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050816"/>
+      <stop offset="55%" stop-color="#0b1224"/>
+      <stop offset="100%" stop-color="#111c36"/>
+    </linearGradient>
+    <linearGradient id="goldLine" x1="0" y1="0" x2="960" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f59e0b"/>
+      <stop offset="50%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e293b" stroke-width="0.7" opacity="0.5"/>
+    </pattern>
+    <filter id="hGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="35"/>
+    </filter>
+    <style>
+      .name { font: 800 36px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #ffffff; letter-spacing: -0.5px; }
+      .sub { font: 600 15px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #94a3b8; }
+      .tag { font: 700 11px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #e2e8f0; letter-spacing: 0.6px; }
+      .kicker { font: 700 11px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; fill: #38bdf8; letter-spacing: 2.2px; }
+      @keyframes pulseBar { 0%, 100% { opacity: 0.9; } 50% { opacity: 0.45; } }
+      @keyframes glowMove { 0%, 100% { opacity: 0.25; } 50% { opacity: 0.42; } }
+      .accent { animation: pulseBar 3.5s ease-in-out infinite; }
+      .glowOrb { animation: glowMove 5s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <rect width="960" height="210" rx="22" fill="url(#hBg)" stroke="#1e293b" stroke-width="1.5"/>
+  <rect width="960" height="210" rx="22" fill="url(#grid)"/>
+
+  <!-- Ambient Glow -->
+  <circle class="glowOrb" cx="820" cy="40" r="110" fill="#38bdf8" filter="url(#hGlow)"/>
+  <circle class="glowOrb" cx="140" cy="190" r="100" fill="#f59e0b" filter="url(#hGlow)"/>
+
+  <!-- Top & Left Glowing Accent Line -->
+  <rect class="accent" x="0" y="0" width="960" height="4" rx="2" fill="url(#goldLine)"/>
+
+  <!-- Content -->
+  <text x="48" y="52" class="kicker">UNIVERSITY LECTURER · SYSTEMS ARCHITECT</text>
+  <text x="48" y="98" class="name">Eng. Ahmed Jabbar Kased</text>
+  <text x="48" y="128" class="sub">Al-Ayen Iraqi University · Dhi Qar, Iraq · Full-Stack TypeScript, React 19, Local AI &amp; Security</text>
+
+  <!-- Integrated Non-Clickable Vector Pills -->
+  <rect x="48" y="150" width="186" height="30" rx="15" fill="#1e293b" stroke="#38bdf8" stroke-width="1"/>
+  <text x="141" y="169" text-anchor="middle" class="tag">AL-AYEN IRAQI UNIVERSITY</text>
+
+  <rect x="246" y="150" width="194" height="30" rx="15" fill="#1e293b" stroke="#f59e0b" stroke-width="1"/>
+  <text x="343" y="169" text-anchor="middle" class="tag">RTM ZIGGURAT ERP v3.0</text>
+
+  <rect x="452" y="150" width="150" height="30" rx="15" fill="#1e293b" stroke="#10b981" stroke-width="1"/>
+  <text x="527" y="169" text-anchor="middle" class="tag">AES-256-GCM SECURITY</text>
+
+  <rect x="614" y="150" width="142" height="30" rx="15" fill="#1e293b" stroke="#818cf8" stroke-width="1"/>
+  <text x="685" y="169" text-anchor="middle" class="tag">OFFLINE LOCAL AI</text>
+</svg>
