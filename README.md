@@ -10,7 +10,7 @@
 
 ### Professional Profile
 
-**Eng. Ahmed Jabbar Kasid** is a **Computer Technical Engineer**, **Database Lecturer at Al-Ayen Iraqi University**, **Multi-Language Programmer**, and **Database & Full-Stack Systems Architect** based in Dhi Qar, Iraq. Combining academic rigor with hands-on systems engineering, he designs high-reliability relational database architectures, offline-first enterprise platforms, medical AI imaging suites, and security-hardened full-stack applications across multiple programming ecosystems.
+**Eng. Ahmed Jabbar Kasid** is a **Computer Technical Engineer**, **Database Lecturer at Al-Ayen Iraqi University**, **Multi-Language Programmer**, and **Database & Full-Stack Systems Architect** based in Dhi Qar, Iraq. Combining academic rigor with hands-on systems engineering, he designs high-reliability relational database architectures, offline-first enterprise platforms, 3D anatomical visualization tools, medical AI imaging suites, and security-hardened full-stack applications across multiple programming ecosystems.
 
 ---
 
@@ -20,8 +20,8 @@
 | :--- | :--- |
 | **Database Engineering & Administration** | Relational Schema Design (1NF–BCNF), SQLite WAL High-Concurrency Mode, MySQL, PostgreSQL, Advanced SQL, Indexing Strategies, Query Execution Plan Tuning, Transactions, Triggers, Stored Procedures, Automated Backup & Recovery |
 | **Multi-Language Programming** | TypeScript, JavaScript (ES2024+), Python, Java, Kotlin, C++, PHP, HTML5, CSS3, Bash & PowerShell Automation |
-| **Full-Stack & Enterprise Architecture** | React 19, Node.js, Express, Electron, Three.js, Vite, Tailwind CSS, PySide6, RESTful API Design, Offline-First Internal LAN Systems, Progressive Web Apps (PWA), WebRTC Real-Time Streaming, Dual-Database Abstraction Layers |
-| **Application Security & Applied AI** | ONNX Runtime (EfficientNet-B3, 2.5D CNN Ensembles), OpenCV, Medical DICOM/NIfTI 3D Reconstruction, AES-256-GCM Encrypted Vaults, Role-Based Access Control (RBAC), IDOR & Injection Mitigation, Audit Logging, Local Offline AI Assistants |
+| **Full-Stack & Enterprise Architecture** | React 19, Node.js, Express, Electron, Three.js, WebGL, Vite, Tailwind CSS, PySide6, RESTful API Design, Offline-First Internal LAN Systems, Progressive Web Apps (PWA), WebRTC Real-Time Streaming, Dual-Database Abstraction Layers |
+| **Application Security & Applied AI** | ONNX Runtime (EfficientNet-B3, 2.5D CNN Ensembles), OpenCV, Medical DICOM/NIfTI 3D Reconstruction, 3D Human Anatomy Meshes, AES-256-GCM Encrypted Vaults, Role-Based Access Control (RBAC), IDOR & Injection Mitigation, Audit Logging, Local Offline AI Assistants |
 
 ---
 
@@ -54,9 +54,10 @@
 
 | Project | Stack & Architecture | Key Capabilities & Direct Downloads |
 | :--- | :--- | :--- |
-| **[RTM Ziggurat School ERP v3.0](https://github.com/ahmedjabbar8/rtm-school-system)**<br>[Download ZIP](https://github.com/ahmedjabbar8/rtm-school-system/archive/refs/heads/main.zip) | TypeScript, React 19, Express, Dual SQLite WAL / MySQL, WebRTC, PWA | Offline-first internal LAN Enterprise School ERP with Local AI Assistant, Academic Early-Warning scoring, QR/Barcode Attendance, WebRTC Live Classes, Question Bank, Library, Transport, AES-256-GCM Vault, and 99/99 verified E2E Security Audit. |
-| **[MRI Scan — Brain Tumor AI Suite](https://github.com/ahmedjabbar8/mri-scan)**<br>[Download ZIP](https://github.com/ahmedjabbar8/mri-scan/archive/refs/heads/main.zip) · [Release v1.0.0](https://github.com/ahmedjabbar8/mri-scan/releases/tag/v1.0.0) | Python, PySide6, ONNX EfficientNet-B3, OpenCV, SQLite | Clinical radiology desktop suite for 4-class Brain MRI tumor classification (ECE 0.0096), automated lesion localization, calibrated confidence analytics, 700+ MRI samples, SQLite patient registry, and structured clinical PDF reporting. |
-| **[Lung Scan — 3D Thoracic CT Studio v2.4.0](https://github.com/ahmedjabbar8/lung-scan)**<br>[Download ZIP](https://github.com/ahmedjabbar8/lung-scan/archive/refs/heads/main.zip) · [Release v2.4.0](https://github.com/ahmedjabbar8/lung-scan/releases/tag/v2.4.0) | TypeScript, React, Three.js, Electron, 3x ONNX 2.5D CNN Ensemble | Offline 3D thoracic CT reconstruction and pulmonary nodule detection workstation (AUC 0.995) featuring NIH 3D Human Reference Atlas, DICOM/LUNA16/NIfTI ingestion, 5 ready-to-run 3D CT demo cases, interactive 3D airway/lesion mapping, and biopsy trajectory planning. |
+| **[RTM Ziggurat School ERP v3.0](https://github.com/ahmedjabbar8/rtm-school-system)**<br>[Repository](https://github.com/ahmedjabbar8/rtm-school-system) · [Download ZIP](https://github.com/ahmedjabbar8/rtm-school-system/archive/refs/heads/main.zip) | TypeScript, React 19, Express, Dual SQLite WAL / MySQL, WebRTC, PWA | Offline-first internal LAN Enterprise School ERP with Local AI Assistant, Academic Early-Warning scoring, QR/Barcode Attendance, WebRTC Live Classes, Question Bank, Library, Transport, AES-256-GCM Vault, and 99/99 verified E2E Security Audit. |
+| **[MRI Scan — Brain Tumor AI Suite](https://github.com/ahmedjabbar8/mri-scan)**<br>[Repository](https://github.com/ahmedjabbar8/mri-scan) · [Release v1.0.0](https://github.com/ahmedjabbar8/mri-scan/releases/tag/v1.0.0) · [Dataset](https://github.com/ahmedjabbar8/mri-scan/tree/main/samples) · [Download ZIP](https://github.com/ahmedjabbar8/mri-scan/archive/refs/heads/main.zip) | Python, PySide6, ONNX EfficientNet-B3, OpenCV, SQLite | Clinical radiology desktop suite for 4-class Brain MRI tumor classification (ECE 0.0096), automated lesion localization, calibrated confidence analytics, 700+ MRI samples, SQLite patient registry, and structured clinical PDF reporting. |
+| **[Lung Scan — 3D Thoracic CT Studio v2.4.0](https://github.com/ahmedjabbar8/lung-scan)**<br>[Repository](https://github.com/ahmedjabbar8/lung-scan) · [Release v2.4.0](https://github.com/ahmedjabbar8/lung-scan/releases/tag/v2.4.0) · [Dataset](https://github.com/ahmedjabbar8/lung-scan/tree/main/public/sample_data/demo_cases) · [Download ZIP](https://github.com/ahmedjabbar8/lung-scan/archive/refs/heads/main.zip) | TypeScript, React, Three.js, Electron, 3x ONNX 2.5D CNN Ensemble | Offline 3D thoracic CT reconstruction and pulmonary nodule detection workstation (AUC 0.995) featuring NIH 3D Human Reference Atlas, DICOM/LUNA16/NIfTI ingestion, 221 real DICOM CT demo slices, interactive 3D airway/lesion mapping, and biopsy trajectory planning. |
+| **[Human Atlas Enhanced — 3D Studio](https://github.com/ahmedjabbar8/human-atlas-enhanced)**<br>[Repository](https://github.com/ahmedjabbar8/human-atlas-enhanced) · [Release v1.0.0](https://github.com/ahmedjabbar8/human-atlas-enhanced/releases/tag/v1.0.0) · [3D Data](https://github.com/ahmedjabbar8/human-atlas-enhanced/tree/main/data) · [Download ZIP](https://github.com/ahmedjabbar8/human-atlas-enhanced/archive/refs/heads/main.zip) | TypeScript, React 19, Three.js, WebGL, Python Desktop, Android Tablet | Interactive 3D Human Anatomy Explorer & Dissection Studio with 2,234+ BodyParts3D meshes, 3,432 canonical anatomy concepts, 17 Teaching Areas, staged 3D explosion, isolation workspaces, and cross-platform Windows Desktop & Android builds. |
 
 ---
 
@@ -79,4 +80,4 @@
 
 ### Academic & Engineering Collaboration
 
-Open to academic research collaboration, database architecture consulting, medical AI imaging research, enterprise educational systems engineering, and open-source technical partnerships. Inquiries may be directed through GitHub or via institutional academic channels at **Al-Ayen Iraqi University**.
+Open to academic research collaboration, database architecture consulting, medical AI imaging research, 3D anatomical education platforms, enterprise educational systems engineering, and open-source technical partnerships. Inquiries may be directed through GitHub or via institutional academic channels at **Al-Ayen Iraqi University**.
