@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="#"><img width="100%" src="./assets/hero-banner.svg?v=3" alt="Eng. Ahmed Jabbar Kased — Computer Technical Engineer and Database Lecturer" /></a>
+  <a href="#"><img width="100%" src="./assets/hero-banner.svg?v=4" alt="Eng. Ahmed Jabbar Kasid — Computer Technical Engineer and Database Lecturer" /></a>
 </p>
 
 <p align="center">
@@ -10,7 +10,7 @@
 
 ### Professional Profile
 
-**Eng. Ahmed Jabbar Kased** is a **Computer Technical Engineer**, **Database Lecturer at Al-Ayen Iraqi University**, **Multi-Language Programmer**, and **Database & Full-Stack Systems Architect** based in Dhi Qar, Iraq. Combining academic rigor with hands-on systems engineering, he designs high-reliability relational database architectures, offline-first enterprise platforms, and security-hardened full-stack applications across multiple programming ecosystems.
+**Eng. Ahmed Jabbar Kasid** is a **Computer Technical Engineer**, **Database Lecturer at Al-Ayen Iraqi University**, **Multi-Language Programmer**, and **Database & Full-Stack Systems Architect** based in Dhi Qar, Iraq. Combining academic rigor with hands-on systems engineering, he designs high-reliability relational database architectures, offline-first enterprise platforms, and security-hardened full-stack applications across multiple programming ecosystems.
 
 ---
 
