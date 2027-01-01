@@ -1,9 +1,9 @@
 <p align="center">
-  <img width="100%" src="./assets/hero-banner.svg" alt="Eng. Ahmed Jabbar Kased" />
+  <a href="#"><img width="100%" src="./assets/hero-banner.svg" alt="Eng. Ahmed Jabbar Kased" /></a>
 </p>
 
 <p align="center">
-  <img width="100%" src="./assets/about-cards.svg" alt="Academic Role, Engineering Focus, Security and Stack" />
+  <a href="#"><img width="100%" src="./assets/about-cards.svg" alt="Academic Role, Engineering Focus, Security and Stack" /></a>
 </p>
 
 ### Flagship Project
@@ -30,11 +30,11 @@
 ### Technology Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,react,nodejs,express,tailwind,vite,sqlite,mysql,python,kotlin,java,cpp,androidstudio,git,github,linux&perline=8" alt="Technology Stack Icons" />
+  <a href="#"><img src="https://skillicons.dev/icons?i=ts,react,nodejs,express,tailwind,vite,sqlite,mysql,python,kotlin,java,cpp,androidstudio,git,github,linux&perline=8&theme=light" alt="Technology Stack Icons" /></a>
 </p>
 
 ### Contribution Activity
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ahmedjabbar8&bg_color=0d1117&color=38bdf8&line=f59e0b&point=ffffff&area=true&hide_border=true" alt="Contribution Activity Graph" />
+  <a href="#"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ahmedjabbar8&bg_color=ffffff&color=0f172a&line=4f46e5&point=06b6d4&area=true&area_color=6366f1&hide_border=true" alt="Contribution Activity Graph" /></a>
 </p>
